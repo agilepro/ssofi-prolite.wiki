@@ -1,6 +1,6 @@
-Welcome to the ssofi-prolite wiki!
+# Welcome to ssofi-prolite!
 
-* SSOFI stands for Single Sign-On Federated dentity
+* SSOFI stands for Single Sign-On Federated Identity
 * SSOFI started out life as an OpenID provider.  Time has passed for OpenID, and it is no longer being supported by any of the big site, or any of the small sites, and compatibility with the OpenID protocol is no longer a goal.
 * SSOFI provides a safe secure login site with capability for people to sign up and to reset their passwords.  
 * On SSOFI, your ID is any email address that is active.
