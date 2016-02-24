@@ -8,7 +8,7 @@ Welcome to the ssofi-prolite wiki!
 * SSOFI runs in any TomCat and keeps all the data in a few data files.  It sends email to any standard SMTP server.  It does not need a database or any other complicated infrastructure.
 * SSOFI is distributed as an easy-to-install WAR file.  There are a couple of parameters to configure, and it will guide you through the configuration if anything is wrong.
 
-Download:  [ssofiProvider_2016_02_23.war](http://kswenson.workcast.org/ssofi/ssofiProvider_2016_02_23.war)
+# Download: 
 
-* The latest release is 
+* The latest release is  [ssofiProvider_2016_02_23.war](http://kswenson.workcast.org/ssofi/ssofiProvider_2016_02_23.war)
 
